@@ -14,5 +14,4 @@ The **Resume Checker** is a smart tool that helps job seekers improve their resu
 
 - **Language**: Python  
 - **Libraries**: PyPDF2, re, collections, Streamlit or Flask  
-- **Frontend**: HTML/CSS (if Flask) or Streamlit components  
-- **Deployment**: Localhost or Streamlit Cloud (optional)
+- **Frontend**: HTML/CSS 
